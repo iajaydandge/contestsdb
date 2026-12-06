@@ -1,6 +1,6 @@
 [
     {
-        "id": "3e8814bccdca49079e8f7539df78b6a0",
+        "id": "da73e493f2f740fca1a4cfb70ababd20",
         "platform": "AtCoder",
         "title": "AtCoder Beginner Contest 488",
         "url": "https://atcoder.jp/contests/abc488",
@@ -8,7 +8,7 @@
         "duration": 6000
     },
     {
-        "id": "be6d8579325d4fa5823c36b11ffca539",
+        "id": "1b21d79288ff4347aff67e651729b3ef",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 080",
         "url": "https://atcoder.jp/contests/agc080",
@@ -16,7 +16,7 @@
         "duration": 10800
     },
     {
-        "id": "5df6feed371f42389cf0a95cfc0350cf",
+        "id": "242c746318d84e729b5a0dbdf24f544d",
         "platform": "AtCoder",
         "title": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
         "url": "https://atcoder.jp/contests/abc489",
@@ -24,7 +24,7 @@
         "duration": 6000
     },
     {
-        "id": "8f7aa8bdd00e449c8a3cbb14d4f01c26",
+        "id": "1839f36f742440bb8f83ca182e8eaccb",
         "platform": "AtCoder",
         "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
         "url": "https://atcoder.jp/contests/abc490",
@@ -32,7 +32,7 @@
         "duration": 6000
     },
     {
-        "id": "c734682e3fd64a54bd814ee0a5e7e5a4",
+        "id": "4927b5ecda19428481d212c5d75140f6",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 081",
         "url": "https://atcoder.jp/contests/agc081",
@@ -40,7 +40,7 @@
         "duration": 10800
     },
     {
-        "id": "8343456a4a2c430e9f646a4944bb6aee",
+        "id": "c0c50094d3664539a8fd46d589765cf4",
         "platform": "AtCoder",
         "title": "AtCoder Beginner Contest 491",
         "url": "https://atcoder.jp/contests/abc491",
@@ -48,7 +48,7 @@
         "duration": 6000
     },
     {
-        "id": "1aee4ce5faa44fc1b6e8007712ca18da",
+        "id": "e6f191a87e3641aeb41f8faf887526c6",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 082",
         "url": "https://atcoder.jp/contests/agc082",
@@ -56,7 +56,7 @@
         "duration": 10800
     },
     {
-        "id": "ccb5515f19cb438faee2ca915fa03be9",
+        "id": "a7b6c87b4eb54f37aee3189b06126f1e",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 083",
         "url": "https://atcoder.jp/contests/agc083",
@@ -64,7 +64,7 @@
         "duration": 10800
     },
     {
-        "id": "18f0aac8a9554cb78a125be23d873d23",
+        "id": "b1700b899d9f457580fb478049129f20",
         "platform": "Codeforces",
         "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
         "url": "https://codeforces.com/contests/2293",
@@ -72,7 +72,23 @@
         "duration": 7200
     },
     {
-        "id": "8655d922ba264cb686748347eab98385",
+        "id": "c24120ccf8f44ab48a5462b13c60b4f1",
+        "platform": "Codeforces",
+        "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+        "url": "https://codeforces.com/contests/2296",
+        "start_time": "2026-12-13T13:35:00+05:30",
+        "duration": 18000
+    },
+    {
+        "id": "4289e0ff63254a3cb24edfc96c642631",
+        "platform": "Codeforces",
+        "title": "Codeforces Round (Div. 3)",
+        "url": "https://codeforces.com/contests/2295",
+        "start_time": "2026-12-11T20:05:00+05:30",
+        "duration": 8100
+    },
+    {
+        "id": "591fc2aab4244434b8c4cc61ee5607eb",
         "platform": "Codeforces",
         "title": "Kotlin Heroes: Episode 15",
         "url": "https://codeforces.com/contests/2282",
@@ -80,7 +96,7 @@
         "duration": 9000
     },
     {
-        "id": "11f3794ac39f437bac50725055bd2451",
+        "id": "ba96375bfe48446a804c41e6c3e04d8d",
         "platform": "Codeforces",
         "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
         "url": "https://codeforces.com/contests/2291",
@@ -88,15 +104,7 @@
         "duration": 1209600
     },
     {
-        "id": "0e9b0db1ed254514976e22f9cbf99e07",
-        "platform": "Codeforces",
-        "title": "Codeforces Round 1139 (Div. 2)",
-        "url": "https://codeforces.com/contests/2294",
-        "start_time": "2026-12-05T20:05:00+05:30",
-        "duration": 7200
-    },
-    {
-        "id": "6836d794a4834da4b90ab89c2efa8ae6",
+        "id": "a0c9a4e0fc64414ea99303918d55231b",
         "platform": "Codeforces",
         "title": "Kotlin Heroes: Practice 15",
         "url": "https://codeforces.com/contests/2286",
@@ -104,7 +112,7 @@
         "duration": 604800
     },
     {
-        "id": "167bbd6ea8a04942834f76dc2a8ff0c2",
+        "id": "44d764efdc6a4a8c8b063fccd604d4a3",
         "platform": "LeetCode",
         "title": "Biweekly Contest 198",
         "url": "https://leetcode.com/contest/biweekly-contest-198",
@@ -112,27 +120,11 @@
         "duration": 5400
     },
     {
-        "id": "9e1668cf0de6462e9cd6d0d0d2bfe4ea",
+        "id": "4863a5f6d1224b899fc8bf474598f41d",
         "platform": "LeetCode",
         "title": "Weekly Contest 532",
         "url": "https://leetcode.com/contest/weekly-contest-532",
         "start_time": "2026-12-13T08:00:00+05:30",
-        "duration": 5400
-    },
-    {
-        "id": "2fc39b3937454ef79a113633b8da8bdf",
-        "platform": "LeetCode",
-        "title": "Weekly Contest 531",
-        "url": "https://leetcode.com/contest/weekly-contest-531",
-        "start_time": "2026-12-06T08:00:00+05:30",
-        "duration": 5400
-    },
-    {
-        "id": "96ba840f8c8346dcac2670e1ca74a19d",
-        "platform": "LeetCode",
-        "title": "Biweekly Contest 197",
-        "url": "https://leetcode.com/contest/biweekly-contest-197",
-        "start_time": "2026-12-05T20:00:00+05:30",
         "duration": 5400
     }
 ]
