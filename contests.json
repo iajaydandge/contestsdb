@@ -1,14 +1,6 @@
 [
     {
-        "id": "d3d3ee6152544ebdab4720d2fba543d5",
-        "platform": "AtCoder",
-        "title": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
-        "url": "https://atcoder.jp/contests/abc489",
-        "start_time": "2026-12-20T17:30:00+05:30",
-        "duration": 6000
-    },
-    {
-        "id": "4074bd3fd3fd434e91e3f860bd475ca3",
+        "id": "4374cd2241234b22b83e34eda309d2d0",
         "platform": "AtCoder",
         "title": "AtCoder Heuristic Contest 076",
         "url": "https://atcoder.jp/contests/ahc076",
@@ -16,7 +8,7 @@
         "duration": 14400
     },
     {
-        "id": "21aaf8ed51ae4715aac58bf6b6ef8215",
+        "id": "25a2e30b7ae94574947f0b1366e73cc1",
         "platform": "AtCoder",
         "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
         "url": "https://atcoder.jp/contests/abc490",
@@ -24,7 +16,7 @@
         "duration": 6000
     },
     {
-        "id": "9a792c66e6824eb19d3aa209245b250a",
+        "id": "6c05c1a6ed8a42638576ad4d544ec1cc",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 081",
         "url": "https://atcoder.jp/contests/agc081",
@@ -32,7 +24,7 @@
         "duration": 10800
     },
     {
-        "id": "915b5520e09841beac968e4490df142e",
+        "id": "f554f8bfdcb54cfd825f1b9f7ed7a8a5",
         "platform": "AtCoder",
         "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
         "url": "https://atcoder.jp/contests/abc491",
@@ -40,7 +32,7 @@
         "duration": 6000
     },
     {
-        "id": "7339ac38f4f447148017c5f15a4b9381",
+        "id": "f955cde2d47b470498f6f696de59bfd6",
         "platform": "AtCoder",
         "title": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
         "url": "https://atcoder.jp/contests/abc492",
@@ -48,7 +40,7 @@
         "duration": 6000
     },
     {
-        "id": "1be75dd3b1cf4f50917ffc5114546ac8",
+        "id": "dc163edb28b24c639040ced5b594e3f0",
         "platform": "AtCoder",
         "title": "ALGO ARTIS Programming Contest 2027 January(AtCoder Regular Contest-- 235)",
         "url": "https://atcoder.jp/contests/arc235",
@@ -56,7 +48,7 @@
         "duration": 7200
     },
     {
-        "id": "b229b22853a24350b4a2334568afe797",
+        "id": "a7203534d13b4d33b40ef1c4dd6c8617",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 082",
         "url": "https://atcoder.jp/contests/agc082",
@@ -64,7 +56,7 @@
         "duration": 10800
     },
     {
-        "id": "2b6bd56a9fc54804bf43477b6338969e",
+        "id": "68f55e4fb1e84b579bbbe69ce737d1ea",
         "platform": "AtCoder",
         "title": "AtCoder Grand Contest 083",
         "url": "https://atcoder.jp/contests/agc083",
@@ -72,7 +64,7 @@
         "duration": 10800
     },
     {
-        "id": "51a720befae748f09067c3283e67333f",
+        "id": "5d4c8ba286cb45b39b1fefce0a4d05c9",
         "platform": "AtCoder",
         "title": "The 4th Masters Championship-qual-",
         "url": "https://atcoder.jp/contests/masters2027-qual",
@@ -80,7 +72,7 @@
         "duration": 21600
     },
     {
-        "id": "bfef33ac847f48f080fe02cd58e65440",
+        "id": "37191c7a5ccf4b9ea0ce0178f50993d1",
         "platform": "Codeforces",
         "title": "Codeforces Round (Div. 2)",
         "url": "https://codeforces.com/contests/2307",
@@ -88,7 +80,7 @@
         "duration": 7200
     },
     {
-        "id": "40a496e9d0c24c0d942cc2f0e85978fc",
+        "id": "f3f5f1a3a13b4537855f27c1e9d1ed61",
         "platform": "Codeforces",
         "title": "Hello 2027",
         "url": "https://codeforces.com/contests/2306",
@@ -96,7 +88,7 @@
         "duration": 10800
     },
     {
-        "id": "efcb7870fe194510b1102de19d973f18",
+        "id": "b002121156d04d4b9903588a3a52ab28",
         "platform": "Codeforces",
         "title": "Good Bye 2026",
         "url": "https://codeforces.com/contests/2301",
@@ -104,7 +96,7 @@
         "duration": 10800
     },
     {
-        "id": "860aa72284934fbcb22c183523ae5e6b",
+        "id": "709d3c27ae5545d8875704319e13a711",
         "platform": "Codeforces",
         "title": "Codeforces Round 1144 (Div. 2)",
         "url": "https://codeforces.com/contests/2300",
@@ -112,7 +104,7 @@
         "duration": 7200
     },
     {
-        "id": "74018a47ff28458ea391561109a32dbe",
+        "id": "2b6572edd1ae48b4876da1fd121d65d3",
         "platform": "Codeforces",
         "title": "Codeforces Round 1143 (Div. 3)",
         "url": "https://codeforces.com/contests/2305",
@@ -120,7 +112,7 @@
         "duration": 9000
     },
     {
-        "id": "18a05f0ce5154a4d8f133f2291a3bcb0",
+        "id": "ec33c91f236047be84dd6b7acf27eccb",
         "platform": "Codeforces",
         "title": "Codeforces Round 1142 (Div. 1)",
         "url": "https://codeforces.com/contests/2302",
@@ -128,7 +120,7 @@
         "duration": 10800
     },
     {
-        "id": "8920ec8548344e2cac2064a5124d7980",
+        "id": "af6d02ef5bff474fb0841f8142739624",
         "platform": "Codeforces",
         "title": "Codeforces Round 1142 (Div. 2)",
         "url": "https://codeforces.com/contests/2303",
@@ -136,7 +128,7 @@
         "duration": 10800
     },
     {
-        "id": "f492a75e375a4688a2079833e5a48107",
+        "id": "2f2b9c224212456f958b8bee80f3bb9a",
         "platform": "Codeforces",
         "title": "Codeforces Round 1142 (Div. 3)",
         "url": "https://codeforces.com/contests/2304",
@@ -144,15 +136,7 @@
         "duration": 10800
     },
     {
-        "id": "8799998ef2884ac08f325468e0b4d68c",
-        "platform": "Codeforces",
-        "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-        "url": "https://codeforces.com/contests/2299",
-        "start_time": "2026-12-20T14:35:00+05:30",
-        "duration": 18000
-    },
-    {
-        "id": "4a56f2a732544acfa1f7ff70fd1dace3",
+        "id": "f120d08640be444ca59be7223e7d870f",
         "platform": "Codeforces",
         "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
         "url": "https://codeforces.com/contests/2291",
@@ -160,7 +144,7 @@
         "duration": 1209600
     },
     {
-        "id": "e630b24d91a84f71ada6574854ef6859",
+        "id": "f32c929fcd354a9b899979a465f94dcd",
         "platform": "LeetCode",
         "title": "Biweekly Contest 199",
         "url": "https://leetcode.com/contest/biweekly-contest-199",
@@ -168,7 +152,7 @@
         "duration": 5400
     },
     {
-        "id": "7428d3bff5664489b0b81f755ef76655",
+        "id": "48f09e6d5cb847268cfb05e69cca6d24",
         "platform": "LeetCode",
         "title": "Weekly Contest 534",
         "url": "https://leetcode.com/contest/weekly-contest-534",
